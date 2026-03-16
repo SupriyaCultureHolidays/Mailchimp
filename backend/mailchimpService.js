@@ -15,7 +15,7 @@ const STATIC_EMAILS = [
   'haldarsupriya28@gmail.com',
   'haldargobinda22@gmail.com',
   'car23eer@gmail.com',
-  
+  'ajit@cultureholidays.com'
 ];
 
 const buildTemplate = (subject, body) => `
@@ -80,7 +80,6 @@ const sendCampaign = async (campaignId) => {
 };
 
 export const sendBulkEmail = async (subject, body) => {
-  await addMembersToList();
   const campaignId = await createCampaign(subject);
   await setCampaignContent(campaignId, subject, body);
   await sendCampaign(campaignId);
